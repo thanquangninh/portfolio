@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thao tác cơ bản với tệp tin và thư mục — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="brand" href="index.html">Academic Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">Giới thiệu</a></li>
+                <li><a href="index.html#projects">Dự án</a></li>
+                <li><a href="index.html#summary">Tổng kết</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detail-hero">
+            <a class="back-link" href="index.html#projects">← Quay lại trang chủ</a>
+            <p class="detail-label">BÀI 01 · Bài tập 1 — Mục 1.4</p>
+            <p class="subheading">Máy tính & thiết bị ngoại vi</p>
+            <h1>Thao tác cơ bản với tệp tin và thư mục</h1>
+        </section>
+
+        <section class="detail-layout">
+            <aside class="detail-aside">
+                <p class="subheading">Thông tin bài học</p>
+                <p>BÀI 01 · Bài tập 1 — Mục 1.4</p>
+                <p>Máy tính & thiết bị ngoại vi</p>
+            </aside>
+
+            <div class="detail-content">
+                <h2>I. Mục tiêu bài học</h2>
+                <h3>Quản lý hệ thống tệp tin trên Windows</h3>
+                <ul class="clean-list">
+                    <li>Kiến thức: Hiểu cơ chế hệ thống tệp phân cấp (Hierarchical File System); phân biệt các trạng thái dữ liệu: lưu trữ tạm thời, sao chép, di chuyển, xóa vào Recycle Bin và xóa vĩnh viễn.</li>
+                    <li>Kỹ năng: Thành thạo thao tác GUI kết hợp phím tắt chuẩn — Win+E, Ctrl+C, Ctrl+V, Ctrl+X, Shift+Delete.</li>
+                    <li>Tư duy: Hình thành nguyên tắc đặt tên chuẩn hóa: không dấu, không khoảng trắng, dùng dấu gạch dưới _ hoặc PascalCase — nền tảng bắt buộc khi làm việc với Python, C++ và dataset lớn.</li>
+                </ul>
+
+                <h2>II. Chi tiết bài tập thực hành</h2>
+                <p>Dưới đây là tệp tài liệu PDF báo cáo chi tiết toàn bộ nhật ký triển khai các bước thực hành thao tác với tệp tin và thư mục:</p>
+
+                <section class="pdf-panel" aria-label="Embedded PDF viewer">
+                    <div class="pdf-panel-header">
+                        <span>Embedded PDF</span>
+                        <a href="images/bai1.pdf" target="_blank" rel="noopener">Open file</a>
+                    </div>
+                    <!-- // TODO: PDF file - replace images/bai1.pdf with your real PDF file path, or replace the file inside the images folder. -->
+                    <object class="pdf-viewer" data="images/bai1.pdf" type="application/pdf">
+                        <div class="pdf-fallback">
+                            <p>Trình duyệt của bạn không hỗ trợ đọc file PDF trực tiếp.</p>
+                            <p><a href="images/bai1.pdf" target="_blank" rel="noopener">Nhấp vào đây để tải file PDF về xem.</a></p>
+                        </div>
+                    </object>
+                </section>
+
+                <h2>Kỹ năng học được</h2>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Quản lý hệ thống tệp phân cấp</h3>
+                        <p>Hiểu rõ cấu trúc thư mục lồng nhau và cách điều hướng hiệu quả trên Windows File Explorer.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Tổ hợp phím tắt chuyên nghiệp</h3>
+                        <p>Thành thạo Ctrl+C/V/X, Shift+Del, Win+E — tăng tốc độ làm việc đáng kể.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Quy tắc đặt tên chuẩn hóa</h3>
+                        <p>Áp dụng nguyên tắc không dấu, không khoảng trắng, dùng _ hoặc PascalCase — tránh lỗi đường dẫn trong Python, C++.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Phân biệt các trạng thái xóa</h3>
+                        <p>Hiểu sự khác biệt giữa xóa tạm thời vào Recycle Bin và xóa vĩnh viễn bằng Shift+Delete.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Copy vs Move — bản chất logic</h3>
+                        <p>Phân biệt sao chép phân nhánh (Copy) và di chuyển độc lập (Cut+Paste) — tránh mất dữ liệu ngoài ý muốn.</p>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Tư duy tổ chức dữ liệu khoa học</h3>
+                        <p>Xây dựng thói quen phân loại, lưu trữ dữ liệu có hệ thống — nền tảng cho công việc xử lý dataset trong Data Science.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <!-- // TODO: Footer - replace this identity block with your own name, student ID, school, class, and year. -->
+        <h3>Trần Thanh An</h3>
+        <p>MSSV: 25024062</p>
+        <p>Đại học Công nghệ — ĐHQGHN</p>
+        <p>QH-2025-I/CQ-A-DS2 · 2025–2026</p>
+    </footer>
+</body>
+</html>
